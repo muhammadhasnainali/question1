@@ -3,7 +3,7 @@
 #include <stdexcept>
 #include <string>
 using namespace std;
-
+// Feature update: Added a new development branch.
 class Student {
 public:
     string roll, name;
